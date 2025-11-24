@@ -1,0 +1,8 @@
+# Copy to application.properties and fill values
+openai.api.key=
+github.token=
+github.owner=qamatters
+github.repo=Playwright
+jenkins.base.url=http://localhost:8080/
+jenkins.user=deepak
+jenkins.token=
